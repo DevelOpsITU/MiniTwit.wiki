@@ -120,3 +120,11 @@ We also got a simple portscan, which can be replicated with a tool like nmap
 
 ![image](https://user-images.githubusercontent.com/11947367/162926639-1fd7db1c-3020-4d94-904a-c5d361e21db9.png)
 
+
+
+# Mozilla Observatory
+Using [Mozilla's "Observatory tests"](https://observatory.mozilla.org/analyze/thomsen-it.dk) we can check for: 
+"preventative measure against cross-site scripting attacks, man-in-the-middle attacks, cross-domain information leakage, cookie compromise, content delivery network compromise, and improperly issued certificates."[[Quote from FAQ]](https://observatory.mozilla.org/faq/) I could not get it to do a HTTP test.
+They offer this [page](https://wiki.mozilla.org/Security/Server_Side_TLS#Modern_compatibility), which is a recommendation of TLS settings to use. They also link to [securityheaders.com](https://securityheaders.com/?followRedirects=on&hide=on&q=https://thomsen-it.dk)  which is a site created by Probely, which does professional securty scans. They complain about missing headers:
+![image](https://user-images.githubusercontent.com/11947367/163826885-6d4534b4-7afe-4674-8de8-c7ac00f70b99.png)
+
