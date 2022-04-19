@@ -1,3 +1,9 @@
+# Vulnerability scanning done with OWASP tool: [ZAP](https://www.zaproxy.org/)
+
+https://github.com/DevelOpsITU/MiniTwit/blob/dev/Docs/ZAP_Scanning_Report.pdf
+
+
+
 
 
 # SSLyze
